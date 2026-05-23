@@ -1,0 +1,31 @@
+.logo {
+    text-align: center;
+    font-size: 50px;
+    span {
+        color: red;
+    }
+}
+.port__title {
+    text-align: center;
+    font-size: 40px;
+}
+.port__p {
+    text-align: center;
+    font-size: 30px;
+    color: gray;
+}
+.box__img {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.box__img img {
+    border-radius: 10px;
+    border: 1px solid gray;
+    width: 400px;
+    height: 300px;
+    transition: 0.3s;
+}
+.box__img img:hover {
+    transform: scale(1.1);
+}
